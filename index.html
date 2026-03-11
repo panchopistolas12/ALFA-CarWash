@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>ALFA CarWash Detailing — Rancagua</title>
+
+<!-- FAVICON -->
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+
+<!-- LINK PREVIEW (WhatsApp, Instagram, iMessage, etc.) -->
+<meta name="description" content="Detailing y CarWash profesional a domicilio en Rancagua y Machalí. Lunes a Sábado 10:00–19:00. Agenda por WhatsApp.">
+<meta property="og:title" content="ALFA CarWash Detailing — Rancagua">
+<meta property="og:description" content="Detailing y CarWash profesional a domicilio en Rancagua y Machalí. ⭐ 5.0 en Google. Lunes a Sábado 10:00–19:00.">
+<meta property="og:image" content="auto1.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ALFA CarWash Detailing — Rancagua">
+<meta name="twitter:description" content="Detailing y CarWash profesional a domicilio en Rancagua y Machalí. ⭐ 5.0 en Google.">
+<meta name="twitter:image" content="auto1.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --black: #080808;
+    --deep: #0f0f0f;
+    --surface: #161616;
+    --gold: #c9a84c;
+    --gold-light: #e8c876;
+    --gold-dim: #7a6030;
+    --white: #f0ece4;
+    --muted: #6b6b6b;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    padding: 18px 20px;
+    display: flex; align-items: center; justify-content: space-between;
+    background: linear-gradient(to bottom, rgba(8,8,8,0.97) 0%, transparent 100%);
+  }
+  .nav-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 20px; letter-spacing: 0.15em; color: var(--white);
+  }
+  .nav-logo span { color: var(--gold); }
+  .nav-cta {
+    background: var(--gold); color: var(--black);
+    padding: 10px 20px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px; font-weight: 500;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    text-decoration: none; border-radius: 2px;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100svh;
+    position: relative;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden; padding: 0 24px;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 100% 60% at 50% 100%, rgba(201,168,76,0.14) 0%, transparent 70%),
+      var(--black);
+  }
+  .hero-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(201,168,76,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.05) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse 90% 70% at 50% 100%, black 0%, transparent 70%);
+    animation: gridMove 18s linear infinite;
+  }
+  @keyframes gridMove {
+    from { transform: translateY(0); }
+    to   { transform: translateY(60px); }
+  }
+  .hero-content {
+    position: relative; z-index: 2;
+    text-align: center;
+    padding-top: 90px; padding-bottom: 60px;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 9px; letter-spacing: 0.3em; text-transform: uppercase;
+    color: var(--gold); border: 1px solid var(--gold-dim);
+    padding: 8px 16px; margin-bottom: 32px;
+    opacity: 0; animation: fadeUp 0.8s ease 0.3s forwards;
+  }
+  .hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(86px, 25vw, 180px);
+    line-height: 0.85; letter-spacing: 0.02em; color: var(--white);
+    opacity: 0; animation: fadeUp 0.9s ease 0.5s forwards;
+  }
+  .hero-title .gold { color: var(--gold); display: block; }
+  .hero-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(16px, 4.5vw, 22px);
+    font-style: italic; color: var(--muted);
+    letter-spacing: 0.05em; margin-top: 18px;
+    opacity: 0; animation: fadeUp 0.9s ease 0.7s forwards;
+  }
+  .hero-cta-group {
+    display: flex; flex-direction: column; align-items: center; gap: 14px;
+    margin-top: 40px;
+    opacity: 0; animation: fadeUp 0.9s ease 0.9s forwards;
+  }
+  .btn-primary {
+    background: var(--gold); color: var(--black);
+    padding: 16px 36px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px; font-weight: 500;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    text-decoration: none; width: 100%; max-width: 300px;
+    text-align: center; border-radius: 2px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn-secondary {
+    color: var(--muted); font-size: 11px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    text-decoration: none;
+    display: flex; align-items: center; gap: 10px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn-secondary::before { content: ''; width: 28px; height: 1px; background: currentColor; }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(22px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── STATS ── */
+  .stats-bar {
+    border-top: 1px solid rgba(201,168,76,0.15);
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+    background: var(--surface);
+    padding: 24px 16px;
+    display: grid; grid-template-columns: repeat(2, 1fr);
+    gap: 20px 0;
+  }
+  .stat-item {
+    display: flex; flex-direction: column; align-items: center; gap: 5px;
+    padding: 0 10px;
+  }
+  .stat-item:nth-child(odd) { border-right: 1px solid rgba(201,168,76,0.12); }
+  .stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 38px; color: var(--gold);
+    letter-spacing: 0.05em; line-height: 1;
+  }
+  .stat-label { font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); text-align: center; }
+
+  /* ── SECTIONS ── */
+  section { padding: 72px 20px; }
+  .section-tag {
+    font-size: 9px; letter-spacing: 0.32em; text-transform: uppercase;
+    color: var(--gold);
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 16px;
+  }
+  .section-tag::after { content: ''; width: 32px; height: 1px; background: var(--gold-dim); }
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(46px, 13vw, 80px);
+    line-height: 0.88; letter-spacing: 0.02em;
+  }
+
+  /* ── GALLERY ── */
+  .gallery { background: var(--deep); padding: 72px 0; }
+  .gallery-header { padding: 0 20px; margin-bottom: 32px; }
+  .gallery-header p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px; font-style: italic;
+    color: var(--muted); line-height: 1.7; margin-top: 14px;
+  }
+  .gallery-wrap {
+    overflow: hidden;
+    mask-image: linear-gradient(90deg, transparent 0%, black 6%, black 94%, transparent 100%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, black 6%, black 94%, transparent 100%);
+  }
+  .gallery-scroll {
+    display: flex; gap: 12px;
+    width: max-content;
+    padding: 0 0 16px;
+  }
+  .gallery-item {
+    flex-shrink: 0;
+    width: 72vw; max-width: 300px;
+    aspect-ratio: 4/3;
+    border-radius: 4px; overflow: hidden;
+    position: relative;
+    background: var(--surface);
+    border: 1px solid rgba(201,168,76,0.1);
+  }
+  .gallery-item img {
+    width: 100%; height: 100%;
+    object-fit: cover; display: block;
+  }
+  /* Placeholder when image missing */
+  .img-placeholder {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 10px;
+    background: var(--surface);
+  }
+  .img-placeholder .ph-icon { font-size: 26px; opacity: 0.35; }
+  .img-placeholder .ph-name { font-size: 11px; letter-spacing: 0.18em; color: var(--gold-dim); }
+  .gallery-item img[data-loaded="true"] + .img-placeholder { display: none; }
+  .gallery-dots {
+    display: flex; justify-content: center; gap: 6px; padding-top: 6px;
+  }
+  .gallery-dots span {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--gold-dim);
+    transition: background 0.3s, width 0.3s;
+  }
+  .gallery-dots span.active { background: var(--gold); width: 18px; border-radius: 3px; }
+
+  /* ── SERVICES ── */
+  .services { background: var(--black); }
+  .services-header { margin-bottom: 36px; }
+  .services-header p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px; font-style: italic;
+    color: var(--muted); line-height: 1.7; margin-top: 16px;
+  }
+  .services-grid { display: flex; flex-direction: column; gap: 2px; }
+  .service-card {
+    background: var(--surface); padding: 28px 24px;
+    position: relative; overflow: hidden;
+    border-left: 2px solid transparent;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .service-card:active { border-left-color: var(--gold); }
+  .service-num {
+    font-family: 'Bebas Neue', sans-serif; font-size: 48px;
+    color: rgba(201,168,76,0.07);
+    position: absolute; top: 10px; right: 16px; line-height: 1;
+  }
+  .service-icon { font-size: 22px; margin-bottom: 14px; display: block; }
+  .service-name {
+    font-family: 'Bebas Neue', sans-serif; font-size: 22px;
+    letter-spacing: 0.05em; color: var(--white); margin-bottom: 8px;
+  }
+  .service-desc { font-size: 12px; line-height: 1.75; color: var(--muted); margin-bottom: 14px; }
+  .service-price { font-family: 'Cormorant Garamond', serif; font-size: 17px; color: var(--gold); font-style: italic; }
+
+  /* ── WHY ── */
+  .why { background: var(--deep); }
+  .why-list { list-style: none; display: flex; flex-direction: column; margin-top: 36px; }
+  .why-item {
+    display: flex; gap: 18px; align-items: flex-start;
+    padding: 22px 0; border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+  .why-item:first-child { border-top: 1px solid rgba(255,255,255,0.05); }
+  .why-check {
+    width: 30px; height: 30px; flex-shrink: 0;
+    border: 1px solid var(--gold-dim);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold); font-size: 12px; margin-top: 2px;
+  }
+  .why-item-title { font-size: 14px; font-weight: 500; margin-bottom: 5px; color: var(--white); }
+  .why-item-desc  { font-size: 12px; color: var(--muted); line-height: 1.7; }
+
+  /* ── PROCESS ── */
+  .process { background: var(--black); }
+  .process-steps {
+    display: flex; flex-direction: column;
+    margin-top: 40px; position: relative;
+  }
+  .process-steps::before {
+    content: '';
+    position: absolute; top: 30px; bottom: 30px; left: 29px;
+    width: 1px;
+    background: linear-gradient(to bottom, var(--gold-dim), var(--gold), var(--gold-dim));
+  }
+  .process-step { display: flex; gap: 22px; align-items: flex-start; padding: 18px 0; }
+  .step-circle {
+    width: 58px; height: 58px; flex-shrink: 0;
+    border: 1px solid var(--gold); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Bebas Neue', sans-serif; font-size: 17px;
+    color: var(--gold); background: var(--black); z-index: 1;
+  }
+  .step-body { padding-top: 9px; }
+  .step-title { font-family: 'Bebas Neue', sans-serif; font-size: 20px; letter-spacing: 0.05em; color: var(--white); margin-bottom: 5px; }
+  .step-desc  { font-size: 12px; color: var(--muted); line-height: 1.7; }
+
+  /* ── TESTIMONIALS CAROUSEL ── */
+  .testimonials {
+    background: var(--deep); padding: 72px 0; overflow: hidden;
+  }
+  .testimonials-header {
+    padding: 0 20px; text-align: center; margin-bottom: 48px;
+  }
+  .testimonials-header .section-tag { justify-content: center; }
+  .testimonials-header .section-tag::after,
+  .testimonials-header .section-tag::before { content: ''; width: 32px; height: 1px; background: var(--gold-dim); }
+
+  .rating-summary {
+    display: inline-flex; align-items: center; gap: 12px;
+    margin-top: 24px;
+    border: 1px solid rgba(201,168,76,0.2);
+    padding: 12px 22px;
+    background: rgba(201,168,76,0.05);
+  }
+  .rating-num  { font-family: 'Bebas Neue', sans-serif; font-size: 34px; color: var(--gold); line-height: 1; }
+  .rating-label{ font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--white); }
+  .rating-sub  { font-size: 10px; color: var(--muted); margin-top: 2px; }
+
+  /* Infinite marquee track */
+  .reviews-track-wrap {
+    position: relative;
+    overflow: hidden;
+    mask-image: linear-gradient(90deg, transparent 0%, black 8%, black 92%, transparent 100%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, black 8%, black 92%, transparent 100%);
+  }
+  .reviews-track {
+    display: flex; gap: 16px;
+    width: max-content;
+    padding: 8px 0 16px;
+  }
+
+  .review-card {
+    background: var(--surface);
+    border: 1px solid rgba(201,168,76,0.1);
+    border-radius: 4px;
+    padding: 26px 24px;
+    width: 280px; flex-shrink: 0;
+    display: flex; flex-direction: column; gap: 12px;
+    transition: border-color 0.3s;
+  }
+  .review-card:hover { border-color: rgba(201,168,76,0.35); }
+  .review-stars { display: flex; gap: 3px; }
+  .review-stars span { color: var(--gold); font-size: 13px; }
+  .review-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px; font-style: italic;
+    color: var(--white); line-height: 1.6; flex: 1;
+  }
+  .review-author {
+    display: flex; align-items: center; gap: 10px;
+    margin-top: 4px;
+  }
+  .review-avatar {
+    width: 32px; height: 32px; border-radius: 50%; flex-shrink: 0;
+    background: var(--gold-dim);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Bebas Neue', sans-serif; font-size: 14px; color: var(--black);
+  }
+  .review-name  { font-size: 11px; font-weight: 500; color: var(--white); }
+  .review-date  { font-size: 10px; color: var(--muted); margin-top: 1px; }
+  .review-google { font-size: 9px; letter-spacing: 0.12em; color: var(--gold-dim); text-transform: uppercase; margin-top: 6px; }
+
+  /* ── FLOATING SOCIAL BUTTONS ── */
+  .float-buttons {
+    position: fixed;
+    bottom: 24px; right: 18px;
+    display: flex; flex-direction: column; gap: 12px;
+    z-index: 200;
+  }
+  .float-btn {
+    width: 52px; height: 52px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .float-btn:active { transform: scale(0.93); }
+  .float-wsp  { background: #25D366; }
+  .float-ig   { background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+  .float-btn svg { width: 24px; height: 24px; fill: #fff; }
+
+  /* ── CTA ── */
+  .cta-section { background: var(--gold); padding: 64px 20px; text-align: center; }
+  .cta-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(52px, 16vw, 80px);
+    color: var(--black); line-height: 0.88; letter-spacing: 0.02em;
+  }
+  .cta-sub { font-size: 12px; color: rgba(0,0,0,0.55); margin-top: 12px; letter-spacing: 0.04em; }
+  .cta-buttons { display: flex; flex-direction: column; align-items: center; gap: 14px; margin-top: 32px; }
+  .btn-dark {
+    background: var(--black); color: var(--gold);
+    padding: 15px 32px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px; font-weight: 500;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    text-decoration: none; width: 100%; max-width: 300px;
+    text-align: center; border-radius: 2px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .cta-phone {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px; color: var(--black);
+    letter-spacing: 0.1em; opacity: 0.65; text-decoration: none;
+  }
+
+  /* ── INFO ── */
+  .info-section {
+    background: var(--surface); padding: 56px 20px;
+    display: flex; flex-direction: column; gap: 36px;
+  }
+  .info-block h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 20px; letter-spacing: 0.1em; color: var(--gold);
+    margin-bottom: 18px; padding-bottom: 12px;
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+  }
+  .info-row {
+    display: flex; justify-content: space-between;
+    padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.04);
+    font-size: 12px;
+  }
+  .info-row span:first-child { color: var(--muted); }
+  .info-row span:last-child  { color: var(--white); }
+  .info-text { font-size: 12px; color: var(--muted); line-height: 2; }
+  .info-text strong { color: var(--white); display: block; margin-top: 12px; margin-bottom: 2px; }
+  .info-text strong:first-child { margin-top: 0; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--black);
+    border-top: 1px solid rgba(201,168,76,0.1);
+    padding: 44px 20px 32px;
+  }
+  .footer-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px; letter-spacing: 0.1em; color: var(--white); margin-bottom: 7px;
+  }
+  .footer-logo span { color: var(--gold); }
+  .footer-tagline { font-size: 11px; color: var(--muted); letter-spacing: 0.07em; line-height: 1.7; }
+  .footer-social { margin-top: 24px; }
+  .social-link {
+    display: inline-flex; align-items: center; gap: 10px;
+    color: var(--muted); text-decoration: none;
+    font-size: 11px; letter-spacing: 0.12em;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .social-icon {
+    width: 32px; height: 32px;
+    border: 1px solid currentColor;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .footer-copy {
+    margin-top: 32px; padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    font-size: 10px; color: var(--muted);
+    display: flex; flex-direction: column; gap: 4px;
+    letter-spacing: 0.07em;
+  }
+
+  /* ── REVEAL ── */
+  .reveal {
+    opacity: 0; transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
+
+  /* ── DESKTOP ── */
+  @media (min-width: 768px) {
+    nav { padding: 24px 60px; }
+    .nav-logo { font-size: 24px; }
+    section { padding: 110px 60px; }
+    .gallery { padding: 110px 0; }
+    .gallery-header { padding: 0 60px; }
+    .gallery-wrap { padding: 0; }
+    .gallery-item { width: 35vw; max-width: 380px; }
+    .stats-bar {
+      grid-template-columns: repeat(4, 1fr);
+      padding: 32px 60px;
+    }
+    .stat-item:nth-child(odd) { border-right: 1px solid rgba(201,168,76,0.12); }
+    .stat-item { border-right: 1px solid rgba(201,168,76,0.12); }
+    .stat-item:last-child { border-right: none; }
+    .stat-num { font-size: 48px; }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .process-steps {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
+    }
+    .process-steps::before {
+      top: 29px; bottom: auto; left: 12.5%; right: 12.5%;
+      width: auto; height: 1px;
+    }
+    .process-step { flex-direction: column; align-items: center; text-align: center; }
+    .step-body { padding-top: 0; }
+    .cta-section {
+      padding: 100px 60px;
+      display: grid; grid-template-columns: 1fr auto;
+      text-align: left; align-items: center; gap: 60px;
+    }
+    .cta-buttons { align-items: flex-end; margin-top: 0; }
+    .info-section { display: grid; grid-template-columns: repeat(3, 1fr); gap: 60px; padding: 80px 60px; }
+    footer { padding: 60px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">ALFA <span>·</span> CarWash</div>
+  <a href="https://wa.me/56990025111" class="nav-cta">Agendar</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Rancagua · Machalí · A Domicilio</div>
+    <h1 class="hero-title">
+      ALFA
+      <span class="gold">CarWash</span>
+    </h1>
+    <p class="hero-subtitle">Detailing profesional. Tu auto, en otro nivel.</p>
+    <div class="hero-cta-group">
+      <a href="https://wa.me/56990025111" class="btn-primary">Solicitar Servicio</a>
+      <a href="#servicios" class="btn-secondary">Ver Servicios</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat-item reveal">
+    <div class="stat-num">5.0</div>
+    <div class="stat-label">★ Google Reviews</div>
+  </div>
+  <div class="stat-item reveal reveal-delay-1">
+    <div class="stat-num">833+</div>
+    <div class="stat-label">Seguidores Instagram</div>
+  </div>
+  <div class="stat-item reveal reveal-delay-2">
+    <div class="stat-num">100%</div>
+    <div class="stat-label">A Domicilio</div>
+  </div>
+  <div class="stat-item reveal reveal-delay-3">
+    <div class="stat-num">6</div>
+    <div class="stat-label">Días de Atención</div>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<!-- Coloca tus fotos en la misma carpeta que este archivo:
+     auto1.png, auto2.png, auto3.png, auto4.png, auto5.png, auto6.png
+     También puedes usar .jpg cambiando el src -->
+<section class="gallery" id="galeria">
+  <div class="gallery-header">
+    <div class="section-tag reveal">Galería</div>
+    <h2 class="section-title reveal reveal-delay-1">NUESTRO<br>TRABAJO</h2>
+    <p class="reveal reveal-delay-2">Cada auto que pasa por nuestras manos sale transformado.</p>
+  </div>
+
+  <div class="gallery-wrap">
+  <div class="gallery-scroll" id="galleryScroll">
+    <div class="gallery-item" data-index="0">
+      <img src="auto1.png" alt="Trabajo 1" loading="lazy">
+      <div class="img-placeholder"><span class="ph-icon">🚗</span><span class="ph-name">auto1.png</span></div>
+    </div>
+    <div class="gallery-item" data-index="1">
+      <img src="auto2.png" alt="Trabajo 2" loading="lazy">
+      <div class="img-placeholder"><span class="ph-icon">🚗</span><span class="ph-name">auto2.png</span></div>
+    </div>
+    <div class="gallery-item" data-index="2">
+      <img src="auto3.png" alt="Trabajo 3" loading="lazy">
+      <div class="img-placeholder"><span class="ph-icon">🚗</span><span class="ph-name">auto3.png</span></div>
+    </div>
+    <div class="gallery-item" data-index="3">
+      <img src="auto4.png" alt="Trabajo 4" loading="lazy">
+      <div class="img-placeholder"><span class="ph-icon">🚗</span><span class="ph-name">auto4.png</span></div>
+    </div>
+    <div class="gallery-item" data-index="4">
+      <img src="auto5.png" alt="Trabajo 5" loading="lazy">
+      <div class="img-placeholder"><span class="ph-icon">🚗</span><span class="ph-name">auto5.png</span></div>
+    </div>
+    <div class="gallery-item" data-index="5">
+      <img src="auto6.png" alt="Trabajo 6" loading="lazy">
+      <div class="img-placeholder"><span class="ph-icon">🚗</span><span class="ph-name">auto6.png</span></div>
+    </div>
+  </div><!-- /gallery-scroll -->
+  </div><!-- /gallery-wrap -->
+  <div class="gallery-dots" id="galleryDots"></div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="servicios">
+  <div class="services-header">
+    <div class="section-tag reveal">Nuestros Servicios</div>
+    <h2 class="section-title reveal reveal-delay-1">LO QUE<br>HACEMOS</h2>
+    <p class="reveal reveal-delay-2">Cada servicio diseñado para devolver a tu vehículo su esplendor original. Trabajamos donde tú estés.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <span class="service-num">01</span>
+      <span class="service-icon">✦</span>
+      <div class="service-name">CarWash Básico</div>
+      <p class="service-desc">Lavado exterior completo, aspirado interior y limpieza de vidrios. El mantenimiento esencial que tu auto merece.</p>
+      <div class="service-price">Desde consultar</div>
+    </div>
+    <div class="service-card reveal reveal-delay-1">
+      <span class="service-num">02</span>
+      <span class="service-icon">◈</span>
+      <div class="service-name">Detailing Interior</div>
+      <p class="service-desc">Limpieza profunda de tapizados, plásticos, cuero y alfombras. Eliminamos manchas y restauramos cada superficie.</p>
+      <div class="service-price">Desde consultar</div>
+    </div>
+    <div class="service-card reveal reveal-delay-2">
+      <span class="service-num">03</span>
+      <span class="service-icon">⬡</span>
+      <div class="service-name">Detailing Exterior</div>
+      <p class="service-desc">Pulido, descontaminación y protección de pintura. Devolvemos el brillo original con productos premium.</p>
+      <div class="service-price">Desde consultar</div>
+    </div>
+    <div class="service-card reveal reveal-delay-3">
+      <span class="service-num">04</span>
+      <span class="service-icon">✧</span>
+      <div class="service-name">Detailing Completo</div>
+      <p class="service-desc">La experiencia total: interior + exterior + tratamiento de pintura. Tu auto renovado de punta a punta.</p>
+      <div class="service-price">Precio especial</div>
+    </div>
+    <div class="service-card reveal reveal-delay-1">
+      <span class="service-num">05</span>
+      <span class="service-icon">⬟</span>
+      <div class="service-name">Tratamiento de Cuero</div>
+      <p class="service-desc">Limpieza, acondicionamiento y protección profesional de asientos y tablero de cuero genuino.</p>
+      <div class="service-price">Desde consultar</div>
+    </div>
+    <div class="service-card reveal reveal-delay-2">
+      <span class="service-num">06</span>
+      <span class="service-icon">◇</span>
+      <div class="service-name">Pulido y Encerado</div>
+      <p class="service-desc">Corrección de pintura, eliminación de ralladuras menores y sellado con cera de alta durabilidad.</p>
+      <div class="service-price">Desde consultar</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why" id="nosotros">
+  <div class="section-tag reveal">Por qué elegirnos</div>
+  <h2 class="section-title reveal reveal-delay-1">EXCELENCIA<br>EN CADA<br>DETALLE</h2>
+  <ul class="why-list">
+    <li class="why-item reveal reveal-delay-1">
+      <div class="why-check">✓</div>
+      <div>
+        <div class="why-item-title">Servicio 100% a Domicilio</div>
+        <div class="why-item-desc">Vamos hasta donde estés en Rancagua y Machalí. Sin que tengas que mover tu auto a ningún lado.</div>
+      </div>
+    </li>
+    <li class="why-item reveal reveal-delay-2">
+      <div class="why-check">✓</div>
+      <div>
+        <div class="why-item-title">Productos Profesionales</div>
+        <div class="why-item-desc">Trabajamos con insumos de calidad premium, respaldados por @carprochile, líderes del sector.</div>
+      </div>
+    </li>
+    <li class="why-item reveal reveal-delay-3">
+      <div class="why-check">✓</div>
+      <div>
+        <div class="why-item-title">5.0 Estrellas en Google</div>
+        <div class="why-item-desc">Nuestros clientes hablan por nosotros. Calificación perfecta en cada uno de nuestros servicios.</div>
+      </div>
+    </li>
+    <li class="why-item reveal reveal-delay-4">
+      <div class="why-check">✓</div>
+      <div>
+        <div class="why-item-title">Equipo Certificado</div>
+        <div class="why-item-desc">Técnicos capacitados y en constante actualización para ofrecerte los mejores resultados posibles.</div>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="proceso">
+  <div class="section-tag reveal">Cómo funciona</div>
+  <h2 class="section-title reveal reveal-delay-1">EL<br>PROCESO</h2>
+  <div class="process-steps">
+    <div class="process-step reveal">
+      <div class="step-circle">01</div>
+      <div class="step-body">
+        <div class="step-title">Contacto</div>
+        <p class="step-desc">Escríbenos por WhatsApp o Instagram. Cuéntanos sobre tu vehículo.</p>
+      </div>
+    </div>
+    <div class="process-step reveal reveal-delay-1">
+      <div class="step-circle">02</div>
+      <div class="step-body">
+        <div class="step-title">Cotización</div>
+        <p class="step-desc">Te enviamos un presupuesto personalizado según el servicio y tipo de auto.</p>
+      </div>
+    </div>
+    <div class="process-step reveal reveal-delay-2">
+      <div class="step-circle">03</div>
+      <div class="step-body">
+        <div class="step-title">Agendamos</div>
+        <p class="step-desc">Elegimos fecha y hora. Coordinamos la llegada a tu domicilio.</p>
+      </div>
+    </div>
+    <div class="process-step reveal reveal-delay-3">
+      <div class="step-circle">04</div>
+      <div class="step-body">
+        <div class="step-title">Listo ✦</div>
+        <p class="step-desc">Transformamos tu auto mientras tú disfrutas de tu tiempo libre.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS CAROUSEL -->
+<section class="testimonials">
+  <div class="testimonials-header">
+    <div class="section-tag reveal">Opiniones Google</div>
+    <h2 class="section-title reveal reveal-delay-1">LO QUE<br>DICEN<br>DE NOSOTROS</h2>
+    <div class="rating-summary reveal reveal-delay-2">
+      <div class="rating-num">5.0</div>
+      <div>
+        <div class="rating-label">★★★★★ Calificación perfecta</div>
+        <div class="rating-sub">10 opiniones verificadas en Google</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Infinite scroll track — cards duplicated for seamless loop -->
+  <div class="reviews-track-wrap">
+    <div class="reviews-track" id="reviewsTrack">
+
+      <!-- CARD 1 -->
+      <div class="review-card">
+        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="review-text">"Excelente servicio. Claro y responsable con el auto. Cumplió todas mis expectativas."</div>
+        <div class="review-author">
+          <div class="review-avatar">IP</div>
+          <div>
+            <div class="review-name">Ivanna Parra</div>
+            <div class="review-date">Hace 2 semanas</div>
+          </div>
+        </div>
+        <div class="review-google">★ Google Review</div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="review-card">
+        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="review-text">"Gran trabajo del equipo Alfa… cordiales en el trato, respetuosos en los tiempos de entrega y la calidad del servicio excepcional. Recomendable al 100%."</div>
+        <div class="review-author">
+          <div class="review-avatar">JS</div>
+          <div>
+            <div class="review-name">Julio Silva</div>
+            <div class="review-date">Hace 2 semanas</div>
+          </div>
+        </div>
+        <div class="review-google">★ Google Review</div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="review-card">
+        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="review-text">"Excelente servicio. Acabado impecable y atención cercana y agradable, sin duda dan ganas de volver."</div>
+        <div class="review-author">
+          <div class="review-avatar">SC</div>
+          <div>
+            <div class="review-name">Sebastián Cortés</div>
+            <div class="review-date">Hace 2 meses</div>
+          </div>
+        </div>
+        <div class="review-google">★ Google Review</div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="review-card">
+        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="review-text">"Realmente extraordinario el trabajo, recomendado al 1000%. Mi auto quedó increíble."</div>
+        <div class="review-author">
+          <div class="review-avatar">GM</div>
+          <div>
+            <div class="review-name">Gustavo Massei</div>
+            <div class="review-date">Hace 2 semanas</div>
+          </div>
+        </div>
+        <div class="review-google">★ Google Review</div>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="review-card">
+        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="review-text">"Mi joyita quedó como nueva, buena atención y muy claro en lo que harían a mi auto. Muchas gracias Ricardo."</div>
+        <div class="review-author">
+          <div class="review-avatar">RM</div>
+          <div>
+            <div class="review-name">Ricardo Moyano</div>
+            <div class="review-date">Hace un mes</div>
+          </div>
+        </div>
+        <div class="review-google">★ Google Review</div>
+      </div>
+
+      <!-- CARD 6 (extra para llenar) -->
+      <div class="review-card">
+        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="review-text">"Servicio a domicilio impecable. Llegaron puntuales y dejaron el auto brillando. Totalmente recomendado."</div>
+        <div class="review-author">
+          <div class="review-avatar">CL</div>
+          <div>
+            <div class="review-name">Cliente Verificado</div>
+            <div class="review-date">Rancagua</div>
+          </div>
+        </div>
+        <div class="review-google">★ Google Review</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FLOATING SOCIAL BUTTONS -->
+<div class="float-buttons">
+  <a href="https://wa.me/56990025111" class="float-btn float-wsp" target="_blank" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+  <a href="https://instagram.com/detailingalfacarwash" class="float-btn float-ig" target="_blank" aria-label="Instagram">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+    </svg>
+  </a>
+</div>
+
+<!-- CTA -->
+<div class="cta-section" id="contacto">
+  <div>
+    <h2 class="cta-title reveal">¿TU AUTO<br>MERECE<br>LO MEJOR?</h2>
+    <p class="cta-sub reveal reveal-delay-1">Contáctanos hoy y agenda tu servicio a domicilio</p>
+  </div>
+  <div class="cta-buttons">
+    <a href="https://wa.me/56990025111" class="btn-dark reveal">Escríbenos por WhatsApp</a>
+    <a href="tel:+56990025111" class="cta-phone reveal reveal-delay-1">9 9002 5111</a>
+  </div>
+</div>
+
+<!-- INFO -->
+<div class="info-section">
+  <div class="info-block reveal">
+    <h3>Horario</h3>
+    <div class="info-row"><span>Lunes – Viernes</span><span>10:00 – 19:00</span></div>
+    <div class="info-row"><span>Sábado</span><span>10:00 – 19:00</span></div>
+    <div class="info-row"><span>Domingo</span><span>12:00 – 18:00</span></div>
+  </div>
+  <div class="info-block reveal reveal-delay-1">
+    <h3>Cobertura</h3>
+    <p class="info-text">
+      <strong>Zonas de atención</strong>Rancagua y Machalí.
+      <strong>Modalidad</strong>Servicio 100% a domicilio. Llevamos todo el equipamiento hasta tu hogar o trabajo.
+    </p>
+  </div>
+  <div class="info-block reveal reveal-delay-2">
+    <h3>Contacto</h3>
+    <p class="info-text">
+      <strong>WhatsApp & Llamadas</strong>9 9002 5111
+      <strong>Instagram</strong>@detailingalfacarwash
+      <strong>Dirección</strong>El Parque 011, Rancagua
+    </p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">ALFA <span>·</span> CarWash</div>
+  <div class="footer-tagline">Detailing & CarWash Profesional<br>Rancagua · Machalí · A Domicilio</div>
+  <div class="footer-social">
+    <a href="https://instagram.com/detailingalfacarwash" class="social-link" target="_blank">
+      <span class="social-icon">ig</span>
+      @detailingalfacarwash
+    </a>
+  </div>
+  <div class="footer-copy">
+    <span>© 2025 ALFA CarWash Detailing. Todos los derechos reservados.</span>
+    <span>Powered by @carprochile</span>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.07, rootMargin: '0px 0px -30px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const t = document.querySelector(a.getAttribute('href'));
+      if (t) t.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  // Hide img placeholder on load, show on error
+  document.querySelectorAll('.gallery-item img').forEach(img => {
+    const ph = img.nextElementSibling;
+    img.addEventListener('load', () => { if(ph) ph.style.display = 'none'; });
+    img.addEventListener('error', () => { img.style.display = 'none'; });
+  });
+
+  // Reviews marquee (JS-driven, works everywhere)
+  (function() {
+    const track = document.getElementById('reviewsTrack');
+    if (!track) return;
+
+    // Clone all cards for seamless loop
+    const origCards = Array.from(track.children);
+    origCards.forEach(card => track.appendChild(card.cloneNode(true)));
+
+    let x = 0;
+    let paused = false;
+    const speed = 0.5; // px per frame
+
+    track.addEventListener('touchstart', () => paused = true,  { passive: true });
+    track.addEventListener('touchend',   () => paused = false, { passive: true });
+    track.addEventListener('mouseenter', () => paused = true);
+    track.addEventListener('mouseleave', () => paused = false);
+
+    function tick() {
+      if (!paused) {
+        x -= speed;
+        // Reset when first half scrolled out
+        const halfW = track.scrollWidth / 2;
+        if (Math.abs(x) >= halfW) x = 0;
+        track.style.transform = `translateX(${x}px)`;
+      }
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  })();
+
+  // Gallery marquee
+  (function() {
+    const track = document.getElementById('galleryScroll');
+    if (!track) return;
+
+    const origItems = Array.from(track.children);
+    origItems.forEach(item => track.appendChild(item.cloneNode(true)));
+
+    track.querySelectorAll('img').forEach(img => {
+      const ph = img.nextElementSibling;
+      img.addEventListener('load',  () => { if (ph) ph.style.display = 'none'; });
+      img.addEventListener('error', () => { img.style.display = 'none'; });
+    });
+
+    let x = 0, paused = false;
+    const speed = 0.6;
+
+    track.addEventListener('touchstart', () => paused = true,  { passive: true });
+    track.addEventListener('touchend',   () => paused = false, { passive: true });
+    track.addEventListener('mouseenter', () => paused = true);
+    track.addEventListener('mouseleave', () => paused = false);
+
+    function tick() {
+      if (!paused) {
+        x -= speed;
+        const halfW = track.scrollWidth / 2;
+        if (Math.abs(x) >= halfW) x = 0;
+        track.style.transform = `translateX(${x}px)`;
+      }
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+
+    const dotsEl = document.getElementById('galleryDots');
+    if (dotsEl) dotsEl.style.display = 'none';
+  })();
+</script>
+</body>
+</html>
